@@ -4,6 +4,8 @@
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/scrapereviews/mcp-server)
 
+[![scrapereviews/mcp-server MCP server](https://glama.ai/mcp/servers/scrapereviews/mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/scrapereviews/mcp-server)
+
 An [MCP](https://modelcontextprotocol.io) server that gives AI assistants (Claude Desktop, Cursor, etc.) access to Trustpilot company profiles, reviews and category rankings via the [ScrapeReviews](https://scrapereviews.com) API.
 
 ## Features
